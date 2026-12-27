@@ -1,6 +1,6 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.4",
   "release_date": "2026-12-27",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "BASLAT_SUNUCU.bat içine otomatik Python kurulum kontrolü (winget) eklendi."
+  "notes": "Ofis Sohbet (Tüm Ofis + özel mesaj) eklendi. Tahsilat Al ve Ödeme Yap mükellef listeleri A-Z sıralandı ve Ödeme Yap filtreleme düzeltildi."
 }
