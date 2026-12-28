@@ -1,6 +1,6 @@
 {
-  "version": "2.1.1",
-  "release_date": "2026-12-28",
+  "version": "2.2.0",
+  "release_date": "2026-12-29",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.1.1: Eksi vergi bakiyesi virmanı düzeltildi (Muhasebe carisine tahakkuk olarak işlenir, kasa bakiyesini bozmaz) ve PDF okuma ekranı genişletildi (1440px / 96vw, uzun dosya adları tutarları kesmez)."
+  "notes": "v2.2.0: Tekil oturum kontrolü (Personel engel, Yönetici devralma, Oturumu Kapat), Tahakkuk → Biz Yatıracağız (sadece tahakkuk tutarı kasaya aktarılır, tahsil girilince arşive kalkar), PDF yeni kayıt onayı & kalıcı unvan/SGK sicil no eşleştirme."
 }
