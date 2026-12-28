@@ -1,6 +1,6 @@
 {
-  "version": "2.0.4",
-  "release_date": "2026-12-27",
+  "version": "2.0.5",
+  "release_date": "2026-12-28",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "Ofis Sohbet (Tüm Ofis + özel mesaj) eklendi. Tahsilat Al ve Ödeme Yap mükellef listeleri A-Z sıralandı ve Ödeme Yap filtreleme düzeltildi."
+  "notes": "Ana bilgisayar ile terminal arasındaki kayıt senkronizasyonu düzeltildi (var STATE + önbellek yenileme). Ofis Sohbet ve A->Z filtreleme düzeltmeleri dahil."
 }
