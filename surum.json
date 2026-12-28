@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "release_date": "2026-12-28",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.1.0: İşlem Geçmişi otomatik 30 gün / maks. 1000 kayıt, Sürekli Vergiler kalan taksit & tutar düşüşü, Eksi bakiye cari virmanı, sade mobil WhatsApp mesajı, Kasa/Kasa Arşiv/Tahakkuk Arşiv başlık sıralama, Raporlar Excel İndir düzeltmesi ve Türkçe i/İ-ı/I arama düzeltmesi."
+  "notes": "v2.1.1: Eksi vergi bakiyesi virmanı düzeltildi (Muhasebe carisine tahakkuk olarak işlenir, kasa bakiyesini bozmaz) ve PDF okuma ekranı genişletildi (1440px / 96vw, uzun dosya adları tutarları kesmez)."
 }
