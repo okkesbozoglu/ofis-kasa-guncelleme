@@ -1,6 +1,6 @@
 {
-  "version": "2.2.2",
+  "version": "2.3.0",
   "release_date": "2026-12-29",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "Tahakkuk → Biz Yatıracağız düzeltmeleri (tümü): (1) Kasada Öde tiki Ödenen sütununa Tahakkuk tutarını otomatik yazar; (2) Biz Yatıracağız'dan geri dönünce boş Kasa satırı otomatik silinir; (3) Kasa Defteri veya Kasa Arşivi'nde kayıt/ödeme varsa uyarı verip değiştirmez; (4) Tahsil silinince veya Kasa satırı Sil butonuyla kaldırılınca tahakkuk Arşiv'den geri döner; (5) Tahakkuk silinirken boş Kasa kaydı temizlenir (ödeme/tahsilat varsa silme engellenir)."
+  "notes": "v2.3.0: (1) Cari Ekstre -> WhatsApp ile Paylaş (PDF): açık olan sekmeye göre gerçek A4 PDF ekstre oluşturup paylaşır; (2) Cari Ekstre -> Tarih aralığı filtresi (Başlangıç-Bitiş + Bu Ay, Son 3 Ay, Bu Yıl, Tümü); (3) Tüm ekranlarda ve giriş kutularında binlik ayırıcılı Türkçe tutar (100.000,00); (4) Üst istatistikte Aktif Kasa Kalan Toplamı ve Net Kasa Değeri (Kasa Bakiyesi Genel - Aktif Kasa Kalan Toplamı)."
 }
