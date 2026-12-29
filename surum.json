@@ -1,6 +1,6 @@
 {
-  "version": "2.2.1",
+  "version": "2.2.2",
   "release_date": "2026-12-29",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.2.1: Yönetici tarafından oturumu kapatılan (veya başka PC'den devralınan) terminal kullanıcıları artık yazı yazıyor veya kayıt yapıyor olsalar bile anında giriş ekranına düşer."
+  "notes": "Tahakkuk → Biz Yatıracağız düzeltmeleri (tümü): (1) Kasada Öde tiki Ödenen sütununa Tahakkuk tutarını otomatik yazar; (2) Biz Yatıracağız'dan geri dönünce boş Kasa satırı otomatik silinir; (3) Kasa Defteri veya Kasa Arşivi'nde kayıt/ödeme varsa uyarı verip değiştirmez; (4) Tahsil silinince veya Kasa satırı Sil butonuyla kaldırılınca tahakkuk Arşiv'den geri döner; (5) Tahakkuk silinirken boş Kasa kaydı temizlenir (ödeme/tahsilat varsa silme engellenir)."
 }
