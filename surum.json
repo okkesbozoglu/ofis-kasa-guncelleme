@@ -1,6 +1,6 @@
 {
-  "version": "2.3.0",
-  "release_date": "2026-12-29",
+  "version": "2.4.0",
+  "release_date": "2026-12-30",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.3.0: (1) Cari Ekstre -> WhatsApp ile Paylaş (PDF): açık olan sekmeye göre gerçek A4 PDF ekstre oluşturup paylaşır; (2) Cari Ekstre -> Tarih aralığı filtresi (Başlangıç-Bitiş + Bu Ay, Son 3 Ay, Bu Yıl, Tümü); (3) Tüm ekranlarda ve giriş kutularında binlik ayırıcılı Türkçe tutar (100.000,00); (4) Üst istatistikte Aktif Kasa Kalan Toplamı ve Net Kasa Değeri (Kasa Bakiyesi Genel - Aktif Kasa Kalan Toplamı)."
+  "notes": "v2.4.0: (1) Kullanıcı kontrollü otomatik yedekleme (Günlük/Haftalık/Aylık + saat + saklama günü + opsiyonel 2. klasör, SQLite DB + JSON, hata olursa 6 saatte bir otomatik tekrar, tüm kullanıcılara Bildirimler zili üzerinden uyarı); (2) Yeni üst başlık düzeni (Bildirimler + Ofis Sohbet sağ üste taşındı, satırların üstünü kapatmaz); (3) Gelişmiş Ofis Sohbet (tek tek mesaj sil, geçmişi temizle, kapalıyken anlık bildirim + zil sesi + sessize al); (4) Otomatik GitHub güncelleme bildirimi (açılışta ve 6 saatte bir kontrol)."
 }
