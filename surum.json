@@ -1,6 +1,6 @@
 {
-  "version": "2.4.1",
+  "version": "2.5.0",
   "release_date": "2026-12-30",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.4.1: (1) 'Kullanıcılar & Veri' sekmesinin adı 'Ayarlar' olarak güncellendi ve Yedekleme bölümüne doğrudan 'Otomatik Yedek Ayarları' butonu eklendi (Yönetici); (2) Ofis Sohbet gönderen bazlı okunmamış sayısı (dropdown ve Bildirimler zili içinden doğrudan o kişinin sohbetine tek tıkla geçiş) + görev çubuğu/sekme başlığı kırmızı bildirim rozeti; (3) Eski kullanılmayan Kasa ↔ Banka Virman modal ve fonksiyon kalıntıları güvenle temizlendi (Vergi ↔ Muhasebe Cari Virmanı ve eski kayıt etiketleri korundu)."
+  "notes": "v2.5.0: (1) Hata düzeltme: Tüm modal ve satır içi tutar kutularında (Tahsilat Yap, Ödeme Yap, Emanet Al/Ver, Borç/Alacak, Tahakkuk, Alacak Planı, Sürekli Vergi, Cari Virman, PDF) canlı binlik ayırıcı (100.000,00) düzeltildi; (2) Kasa → 'Cari Dışı Borç/Alacak' yenilendi: Eski Emanetler kartı kaldırıldı, 'Borç Alacak Listesi' hem Borç (− Öde, kasadan düşer) hem Alacak (+ Tahsil Et, kasaya ekler) olarak birleştirildi; sütun sıralama, kompakt Vade/Son İşlem görünümü, tam sayfa Ekstre (WhatsApp PDF, PDF Aktar, Excel Aktar, Yazdır) ve liste Excel/PDF dışa aktarımı eklendi; (3) Veri doğrulama & mükerrer kayıt güvenliği: Çift tıklama koruması, Tahakkuk (aktif + arşiv) mükerrer uyarısı, AA/YYYY dönem ayı kontrolü, VKN/TCKN hane ve aynı ünvan uyarısı, Kasa ve Borç/Alacak mükerrer kayıt uyarısı."
 }
