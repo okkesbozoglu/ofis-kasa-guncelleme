@@ -1,6 +1,6 @@
 {
-  "version": "2.6.3",
-  "release_date": "2026-12-30",
+  "version": "2.6.4",
+  "release_date": "2026-12-31",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.6.3: (1) '+ Tahsilat Al' → 'Muhasebe Ücreti' seçildiğinde bekleyen muhasebe ücreti tahakkukları tablo olarak listelenir (Tüm mükellefler, Otomatik Dağıt, kısmi/tam tahsilat ve 'Listede yok, elle ücret satırı ekle'); (2) '− Ödeme Yap' ekranına 'Diğer Ödeme' seçeneği eklendi (Ofis Gideri tek başına kuralı ve %100 tutar dağıtım kontrolüyle tam uyumlu)."
+  "notes": "v2.6.4: Küçük hata düzeltmeleri ve iyileştirmeler."
 }
