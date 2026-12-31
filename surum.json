@@ -1,6 +1,6 @@
 {
-  "version": "2.6.4",
+  "version": "2.6.5",
   "release_date": "2026-12-31",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.6.4: Küçük hata düzeltmeleri ve iyileştirmeler."
+  "notes": "v2.6.5: (1) Giriş ekranı artık her bilgisayarda son seçilen kullanıcıyı hatırlar; (2) Tahakkuk ve Kasa Arşivi'ne otomatik dönem/ay ve işlem türü filtreleri ile özet satırı eklendi; (3) Rapor Merkezi Excel ve PDF çıktıları kurumsal başlık, hazırlayan kişi ve A4 yatay baskı düzeniyle yenilendi; (4) 7/24 Sunucu Bekçi güncellendi (oturum açılışında başlatma, kodlama düzeltmesi ve durum günlüğü)."
 }
