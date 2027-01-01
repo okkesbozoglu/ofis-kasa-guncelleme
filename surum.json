@@ -1,6 +1,6 @@
 {
-  "version": "2.6.9",
+  "version": "2.6.10",
   "release_date": "2027-01-01",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.6.9: (1) + Tahsilat Al ve − Ödeme Yap kişi seçimine tek tıkla × temizleme butonu ve her iki ekranda da çalışan canlı eşleşen liste eklendi; (2) Örnek veride kalan 6 kullanılmayan dekont_no alanı temizlendi; (3) Ayarlar'dan Örnek Verileri Sıfırla kaldırıldı, Son Güvenlik Yedeğine Dön yalnızca Yöneticiye kısıtlandı ve Tüm Kayıtları Temizle kayıt özeti + Yönetici 4 haneli PIN onayına bağlandı; (4) Tahakkuk Listesi Türü sütunu 210px ile sınırlandırılarak uzun PDF/not metinlerinin ekranı taşırması önlendi; (5) Klavye kısayolları eklendi: Esc (pencere kapat), F1 (Tahsilat Al), F2 (Ödeme Yap)."
+  "notes": "v2.6.10: (1) Kasa Arşivi → Arşivi Temizle ve Tahakkuk Arşivi → Arşivi Temizle işlemleri de Tüm Kayıtları Temizle gibi kayıt sayısı özeti, isteğe bağlı .json yedek indirme, otomatik güvenlik yedeği ve Yönetici 4 haneli şifre (PIN) doğrulaması ile koruma altına alındı."
 }
