@@ -1,6 +1,6 @@
 {
-  "version": "2.6.8",
+  "version": "2.6.9",
   "release_date": "2027-01-01",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.6.8: (1) + Tahsilat Al ile Biz Yatırdık tahakkuku tahsil edildiğinde Kasa'da ikinci bir satır açılmaz; mevcut Vergi Ödemesi satırının TAHSİL tutarı ve Ödendi durumu güncellenir (kısmi tahsilatta kalan tutar listede kalır, tam tahsilatta Arşiv'e taşınır); (2) Kasa Defteri'nde satır içi TAHSİL girilip tutar tamamlandığında bağlı Biz Yatırdık tahakkuku da otomatik Arşiv'e taşınır (geri alınırsa tekrar aktif listeye döner)."
+  "notes": "v2.6.9: (1) + Tahsilat Al ve − Ödeme Yap kişi seçimine tek tıkla × temizleme butonu ve her iki ekranda da çalışan canlı eşleşen liste eklendi; (2) Örnek veride kalan 6 kullanılmayan dekont_no alanı temizlendi; (3) Ayarlar'dan Örnek Verileri Sıfırla kaldırıldı, Son Güvenlik Yedeğine Dön yalnızca Yöneticiye kısıtlandı ve Tüm Kayıtları Temizle kayıt özeti + Yönetici 4 haneli PIN onayına bağlandı; (4) Tahakkuk Listesi Türü sütunu 210px ile sınırlandırılarak uzun PDF/not metinlerinin ekranı taşırması önlendi; (5) Klavye kısayolları eklendi: Esc (pencere kapat), F1 (Tahsilat Al), F2 (Ödeme Yap)."
 }
