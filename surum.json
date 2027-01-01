@@ -1,6 +1,6 @@
 {
-  "version": "2.6.10",
+  "version": "2.7.0",
   "release_date": "2027-01-01",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.6.10: (1) Kasa Arşivi → Arşivi Temizle ve Tahakkuk Arşivi → Arşivi Temizle işlemleri de Tüm Kayıtları Temizle gibi kayıt sayısı özeti, isteğe bağlı .json yedek indirme, otomatik güvenlik yedeği ve Yönetici 4 haneli şifre (PIN) doğrulaması ile koruma altına alındı."
+  "notes": "v2.7.0: (1) Ölü ve mükerrer kod temizliği: 2 ezilen eski fonksiyon (openTahsilatSplitModal, openYatirModal) ve hiçbir yerden çağrılmayan 13 eski fonksiyon kaldırıldı (index.html 11.821 → 11.310 satır, net 511 satır temizlendi); (2) Performans iyileştirmesi: Tahakkuk, Kasa Defteri, Kasa Arşivi ve Seçtiklerimi Yansıt arama kutularına 120ms gecikme (debounce) eklenerek hızlı yazarken akıcı filtreleme sağlandı."
 }
