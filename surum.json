@@ -1,6 +1,6 @@
 {
-  "version": "2.6.5",
-  "release_date": "2026-12-31",
+  "version": "2.6.6",
+  "release_date": "2027-01-01",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.6.5: (1) Giriş ekranı artık her bilgisayarda son seçilen kullanıcıyı hatırlar; (2) Tahakkuk ve Kasa Arşivi'ne otomatik dönem/ay ve işlem türü filtreleri ile özet satırı eklendi; (3) Rapor Merkezi Excel ve PDF çıktıları kurumsal başlık, hazırlayan kişi ve A4 yatay baskı düzeniyle yenilendi; (4) 7/24 Sunucu Bekçi güncellendi (oturum açılışında başlatma, kodlama düzeltmesi ve durum günlüğü)."
+  "notes": "v2.6.6: (1) + Tahsilat Al ekranında Vergi yerine gerçek tür adları (KDV, SGK Primi, MUHSGK vb.) ve her satıra Eşitle butonu eklendi; (2) + Tahsilat Al Muhasebe Ücreti bölümünde çoklu elle ücret satırı ekleme, silme ve Eşitle desteği eklendi; (3) Biz Yatırdık akışı düzeltildi (cari kartta çift görünmez, tahsil edilince Kasada Bekleyen listesinden düşer, Biz Yatırdık rozeti gösterilir); (4) Mükellef Cari Listesi'ne Seçtiklerimi Tahakkuka Yansıt seçim penceresi eklendi; (5) Tahakkuk Listesi → Seçilenleri Tahsil Et ekranında Gelen Tutar = Seçilen/Dağıtılan Tutar eşitliği zorunlu yapıldı; (6) + Tahsilat Al ile tamamı tahsil edilen Biz Yatırdık ve diğer tahakkuklar aktif listeden düşüp Arşiv'e taşınır."
 }
