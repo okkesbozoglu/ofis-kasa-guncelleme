@@ -1,6 +1,6 @@
 {
-  "version": "2.6.6",
+  "version": "2.6.7",
   "release_date": "2027-01-01",
   "download_url": "https://github.com/okkesbozoglu/ofis-kasa-guncelleme/releases/latest/download/KasaTakip_LAN_v2.zip",
-  "notes": "v2.6.6: (1) + Tahsilat Al ekranında Vergi yerine gerçek tür adları (KDV, SGK Primi, MUHSGK vb.) ve her satıra Eşitle butonu eklendi; (2) + Tahsilat Al Muhasebe Ücreti bölümünde çoklu elle ücret satırı ekleme, silme ve Eşitle desteği eklendi; (3) Biz Yatırdık akışı düzeltildi (cari kartta çift görünmez, tahsil edilince Kasada Bekleyen listesinden düşer, Biz Yatırdık rozeti gösterilir); (4) Mükellef Cari Listesi'ne Seçtiklerimi Tahakkuka Yansıt seçim penceresi eklendi; (5) Tahakkuk Listesi → Seçilenleri Tahsil Et ekranında Gelen Tutar = Seçilen/Dağıtılan Tutar eşitliği zorunlu yapıldı; (6) + Tahsilat Al ile tamamı tahsil edilen Biz Yatırdık ve diğer tahakkuklar aktif listeden düşüp Arşiv'e taşınır."
+  "notes": "v2.6.7: (1) Mükellef Cari → Seçtiklerimi Tahakkuka Yansıt listesi düzeltildi (alacak planları m.alacak_planlari ve sorumlu alanı m.sorumlu_personel üzerinden okunur); (2) Mükellef Cari → Muhasebe Ücreti Kalan Alacak artık fazla tahsilat/avans durumunda eksi bakiye (Fazla Ödeme / Avans) gösterir; (3) Ödeme Yap → Mükellef henüz göndermedi seçeneğinde manuel girilen vergi/SGK ödemeleri de otomatik Biz Yatırdık olarak Tahakkuk Listesi'ne eklenir (kısmi tahsilatta kalan tutar listede kalır, tam tahsilatta Arşiv'e taşınır); (4) Tahakkuk Listesi, Kasa Defteri ve Kasa Arşivi'nde Mükellef Ara kutusu ilk sıraya alındı."
 }
